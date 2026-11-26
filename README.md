@@ -1,6 +1,6 @@
 # The Climb
 
-Category: Crypto  |  Worth up to 350 points
+Category: Crypto  | 
 
 ## The challenge
 "We are not lost, we're right here somewhere on this little blue line. Wait, why do I feel like I'm being watched?"
